@@ -196,3 +196,4 @@ optional fixture paths and validates expected fields and error codes before
 emitting normalized results. `go test -race ./...` also tests read-timeout
 retry behavior, write non-replay, active-lock waiting, stale-lock reporting,
 and the full engine lifecycle.
+ --- [Website](https://www.rizzbase.tech) · [SDKs](https://www.rizzbase.tech/sdks/) · [Tools](https://www.rizzbase.tech/tools/) · [Electron store guide](https://www.rizzbase.tech/electron-store/)
