@@ -1,4 +1,10 @@
-# Go SDK
+# Rizzbase for Go
+
+**Build without limits. Own what you build.**
+
+The database that never phones home.
+
+Your database. Your device. Your keys.
 
 The Go SDK is a process client for the separately installed Rizzbase engine.
 It uses the same JSON-over-stdin/stdout protocol as the Node.js and Python
